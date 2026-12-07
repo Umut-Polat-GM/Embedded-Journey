@@ -1,0 +1,26 @@
+# Derleme çıktıları
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+build/
+Debug/
+Release/
+
+# Makefile'ların ürettiği çalıştırılabilir dosyalar (her klasörün kendi adı)
+**/bin/
+
+# Editör / sistem
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Gizli bilgiler — ASLA commit etme
+.env
+secrets.h
+*.pem
+*.key
