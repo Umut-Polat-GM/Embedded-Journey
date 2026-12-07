@@ -1,6 +1,6 @@
-# embedded-journey
+# Embedded-Journey
 
-Elektrik-elektronik mühendisliği ve web geliştirme geçmişiyle **gömülü sistemlere** geçiş sürecim.
+Elektrik-elektronik mühendisliği ve yazılım geliştirme geçmişiyle **gömülü sistemlere** geçiş sürecim.
 Hedefim **bağlantılı enerji sistemleri**: EV şarj (OCPP), akıllı enerji ölçümü, IoT.
 
 Bu repo öğrenirken yazdığım kodları, alıştırmaları ve projeleri içerir.
